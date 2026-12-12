@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "2026.12",
+  "jurisdiction": "TR",
+  "lastStatutoryCheck": "2026-12-12",
+  "canonicalSourceUrl": "https://www.istanbulmalimusavirlik.net/e-ticaret-ve-pazaryeri-vergi-muhasebesi-rehberi/",
+  "profitCalculatorUrl": "https://www.istanbulmalimusavirlik.net/2026-e-ticaret-pazaryeri-kar-hesaplama-robotu/",
+  "maintainer": {
+    "name": "İstanbul Mali Müşavirlik – SMMM Ayşe Nil Boyacıoğlu",
+    "author": "SMMM Ayşe Nil Boyacıoğlu",
+    "chamber": "İSMMMO",
+    "registryNumber": "49830",
+    "website": "https://www.istanbulmalimusavirlik.net/",
+    "digitalPortalUrl": "https://www.istanbulmalimusavirlik.net/dijital-mali-musavirlik/"
+  },
+  "domesticMarketplaceTaxRules": {
+    "ecommerceWithholdingTax": {
+      "ratePercent": 1,
+      "statutoryBasis": "9284 Sayılı Cumhurbaşkanı Kararı (GVK m. 94/19, KVK m. 15/1-h & m. 30/1-i)",
+      "creditMechanism": "Pazaryerleri tarafından kaynağında kesilen %1 tevkifat, satıcının geçici vergi ve yıllık gelir/kurumlar vergisi beyannamelerinde mahsup edilir."
+    },
+    "invoicingPrinciple": "Müşteriye brüt satış tutarı üzerinden e-Fatura/e-Arşiv düzenlenir; pazaryeri komisyon ve kargo faturaları giderleştirilir.",
+    "fullEArchiveMandate2027": {
+      "effectiveDate": "2027-01-01",
+      "thresholdTRY": 0,
+      "statutoryBasis": "598 Sıra No.lu VUK Genel Tebliği"
+    }
+  },
+  "crossBorderAndMicroExport": {
+    "etgbLimits": {
+      "maxGrossWeightKg": 300,
+      "maxValueEUR": 15000,
+      "vatRatePercent": 0,
+      "vatRefundEligible": true
+    },
+    "soleProprietorshipMicroExportDeduction": {
+      "deductionRatePercent": 50,
+      "statutoryBasis": "193 Sayılı GVK Madde 89/16"
+    },
+    "corporateExportTaxReduction": {
+      "standardCorporateTaxPercent": 25,
+      "exportDiscountedCorporateTaxPercent": 20,
+      "pointReduction": 5,
+      "statutoryBasis": "5520 Sayılı KVK Madde 32/7"
+    }
+  },
+  "specialExemptionsAndDigitalAds": {
+    "homeEcommerceCraftExemption": {
+      "statutoryBasis": "GVK Madde 9/10",
+      "bankWithholdingPercentNoEmployee": 4,
+      "bankWithholdingPercentWithEmployee": 2,
+      "guideUrl": "https://www.istanbulmalimusavirlik.net/2026-evden-e-ticaret-vergi-muafiyeti-limiti/"
+    },
+    "socialMediaCreatorExemption": {
+      "statutoryBasis": "GVK Mükerrer Madde 20/B",
+      "bankWithholdingPercent": 15,
+      "guideUrl": "https://www.istanbulmalimusavirlik.net/sosyal-medya-fenomeni-sirket-kurulusu/"
+    },
+    "foreignDigitalAdsCompliance": {
+      "statutoryBasis": "476 Sayılı Cumhurbaşkanı Kararı & KDVK m. 9",
+      "obligations": ["Sorumlu sıfatıyla KDV-2 Beyannamesi", "Dijital reklam stopajı kontrolü"],
+      "guideUrl": "https://www.istanbulmalimusavirlik.net/google-facebook-instagram-reklam-vergi-stopaj-kdv-2026/"
+    }
+  }
+}
